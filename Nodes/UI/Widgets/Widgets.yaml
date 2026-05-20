@@ -290,11 +290,6 @@ Children:
       DataType: Size
       ModellingRule: Optional
       Value: 560.0
-    - Name: BorderThickness
-      Type: BaseDataVariableType
-      DataType: Size
-      ModellingRule: Optional
-      Value: 1.0
     - Name: HorizontalAlignment
       Type: BaseVariableType
       DataType: HorizontalAlignment
@@ -722,6 +717,12 @@ Children:
           Type: BaseDataVariableType
           DataType: NodeId
           AccessLevel: Read
+        - Name: SortColumn
+          Type: BaseDataVariableType
+          DataType: NodeId
+        - Name: SortOrder
+          Type: BaseDataVariableType
+          DataType: SortOrderEnum
       - Name: FolderPath
         Type: BaseDataVariableType
         DataType: ResourceUri
@@ -961,7 +962,7 @@ Children:
             Value: {"NamespaceIndex":14,"TextId":"Confirm"}
           - Name: ImagePosition
             Type: BaseDataVariableType
-            DataType: Position
+            DataType: ButtonImagePosition
             ModellingRule: Optional
             Value: 4
           - Name: HorizontalAlignment
